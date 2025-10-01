@@ -1,0 +1,5 @@
+[
+  { "id": "banking", "name": "Banking", "url": "https://bank.demo.com" },
+  { "id": "ecommerce", "name": "E-Commerce", "url": "http://localhost:5173/?token=394i932u" },
+  { "id": "news", "name": "News", "url": "https://news.demo.com" }
+]
